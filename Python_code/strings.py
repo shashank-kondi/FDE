@@ -157,3 +157,50 @@ for i in range(10):
     if(i==7):
         break
     print(i)
+
+#############################################
+for i in range(10):
+    print(i)
+
+for i in range(11):
+  print("7 x",i,"=",7*i)
+
+#Print all numbers from 1 to 50. For multiples of 3 print "Fizz", multiples of 5 print 
+#"Buzz", multiples of both print "FizzBuzz". (A classic interview question.)
+
+for i in range(51):
+    if(i%3!=0 and i%5!=0):
+        print(i)
+    elif(i%3==0 and i%5==0):
+        print("FizzBuzz")
+    elif(i%3==0):
+        print("Fizz")
+    elif(i%5==0):
+        print("Buzz")
+    
+##########################################
+
+score = [45,23,55,1,13]
+print("First element of the list :",score[0])
+print("last element of the list :",score[-1])
+print("length of the list is :",len(score))
+
+score.append(99) #added "99" to the list
+score.remove(23) # removed "23" element
+score[3]=66 #changed 3rd index element
+print("List :",score) # print score
+
+print(f"SUM:",sum(score),"MAX:",max(score),"MIN:",min(score)) # sum , max , min of list
+print(sorted(score)) #print elements of list in a order
+print(slice(score[1:3])) # exchange position of index 1 element with index 3 element
+print(score) # print updated score
+
+
+
+#### TUPLES ######
+location = (13.45,14.99)
+location = (99.99,44.44)
+lat , lon = location
+
+print(lat,lon)
+    

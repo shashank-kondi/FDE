@@ -1,6 +1,5 @@
-for i in range(10):
-    if(i==3):
-        continue
-    if(i==7):
-        break
-    print(i)
+location = (13.45,14.99)
+location = (99.99,44.44)
+lat , lon = location
+
+print(lat,lon)
